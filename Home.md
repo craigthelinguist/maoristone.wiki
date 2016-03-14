@@ -1,18 +1,16 @@
 Deck Building
 -------------
-
 You build a deck based around buildings, spells, and synergy cards.
 
 If you choose some race/civilization you might have e.g. 20 buildings to pick from but your deck may only be restricted to 5 buildings so you must build on the synergy between them.
 
 The Game Board
 --------------
-
 The gameboard is split into two sides, one for each player. On each side you have some building tiles and unit tiles.
 
 All cards in your deck are visible at all times (no RNG).
 
-Your turn is split into two phases: tech phase and unit phas.e
+Your turn is split into two phases: tech phase and unit phase.
 
 Tech Phase
 ----------
@@ -30,5 +28,26 @@ The Win Condition
 -----------------
 To win the game you must destroy your opponents town hall?
 
-Deck Building
+A Sample Game
 -------------
+
+Let's say your deck contains the following buildings: Stable, Church and the following synergies: Paladins.
+
+### Turn 1
+* Tech Phase: you play Church.
+* Database: you have Priest x1 in your Database from the Church.
+* Unit Phase: you play the Priest on the board (so now have 0 units in Database). You end turn.
+
+### Turn 2
+* Tech Phase: you play Stable.
+* Database: you have Priest x1 from Church
+* Unit Phase: you decide not to play a unit, but attack with your priest on the board.
+
+### Turn 3
+* Tech Phase: you play Paladins synergy, which adds x1 Paladin to your database if you have a Church and Stable in play.
+* Database; you have Priest x2, Knight x1, Paladin x1
+* Unit Phase: you play a Knight and a Priest and attack with all your units.
+
+etc.
+
+
